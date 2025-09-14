@@ -1,0 +1,159 @@
+
+#container{
+    display: flex;
+    width: 95%;
+    margin: auto;
+    #main{
+        width: 70%;
+        min-height: 100vh;
+        h2{
+            margin-top: 40px;
+            color: hsl(14, 65%, 9%);
+            font-family: Arial, Helvetica, sans-serif;
+        }  
+        #wrapper{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 30px;
+            > div{
+                width: 30%;
+                > img{
+                    width: 100%;
+                    border-radius: 8px;
+                }
+                > nav{
+                    margin-top: 30px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    button{
+                        min-width: 160px;
+                        min-height: 40px;
+                        border: 1px solid hsl(14, 65%, 9%);
+                        border-radius: 50px;
+                        background-color: #FFF;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        position: absolute;
+                        margin-left: 40px;
+                        cursor: pointer;
+                        margin-top: -50px;
+                        > img{
+                            margin-right: 5px;
+                            cursor: pointer;
+                        }
+                    }
+                    > p{
+                        color: hsl(7, 20%, 60%);
+                        margin-bottom: 4px;
+                    }
+                    > li{
+                        list-style-type: none;
+                        margin-top: 5px;
+                        color: hsl(14, 86%, 42%);
+                    }
+                    summary{
+                        display: flex;
+                        min-width: 160px;
+                        min-height: 40px;
+                        border-radius: 50px;
+                        background-color: hsl(14, 86%, 42%);
+                        align-items: center;
+                        justify-content: space-around;
+                        position: absolute;
+                        margin-left: 40px;
+                        cursor: pointer;
+                        margin-top: -125px;
+                        color: #FFF;
+                        > img{
+                            padding: 4px;
+                            border-radius: 20px;
+                            border: 1px solid #FFF;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .main{
+        width: 30%;
+        min-height: 100vh;
+        margin-left: 30px;
+        margin-top: 50px;
+        > #fill{
+            background-color: #FFF;
+            width: 100%;
+            min-height: 50vh;
+            > h2{
+                color: hsl(14, 86%, 42%);
+                padding: 20px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .empty-cart{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                color:  hsl(12, 20%, 44%);
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            #fiil-cart{
+                min-height: 10vh;
+                margin-top: 20px;
+                /* display: none; */
+                > section{
+                    padding-left: 20px;
+                    font-size: 14px;
+                    margin-bottom: 20px;
+                    font-family: Arial, Helvetica, sans-serif;
+                    > img{
+                        float: right;
+                        margin-right: 30px;
+                        padding: 5px;
+                        border: 1px solid hsl(12, 20%, 44%);
+                        border-radius: 50px;
+                        cursor: pointer;
+                    }
+                    > h4{
+                        margin-bottom: 10px;
+                    }
+                    > #quantity{
+                        color: hsl(14, 86%, 42%);
+                    }
+                    > #price{
+                        margin: 0px 10px;
+                        color: hsl(7, 20%, 60%);
+                    }
+                    > #total{
+                        color: hsl(14, 25%, 72%);
+                    }
+                }
+                
+            }
+        }
+        
+    }
+}
+@media screen and (max-width: 1000px){
+    #container{
+        flex-direction: column;
+        #main{
+            width: 80%;
+            margin: auto;
+            #wrapper{
+                flex-direction: column;
+                > div{
+                    width: 100%;
+                    > nav{
+                        button{
+                            margin-left: 250px;
+                        }
+                    }
+                }
+            }
+        }
+        .main{
+            width: 80%;
+            margin: auto;
+        }
+    }
+}
